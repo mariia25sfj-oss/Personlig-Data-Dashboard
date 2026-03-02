@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Book Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📚 Personal Book Dashboard</h1>
+
+<!-- Form -->
+<div class="card form">
+
+<input type="text" id="bookTitle" placeholder="Book title">
+<input type="text" id="author" placeholder="Author">
+<input type="text" id="genre" placeholder="Genre">
+<input type="number" id="pages" placeholder="Pages">
+
+<button id="addBtn">Add Book</button>
+
+</div>
+
+<!-- Controls -->
+<div class="card controls">
+
+<input type="text" id="filterInput" placeholder="Filter by title">
+
+<select id="sortSelect">
+<option value="">Sort</option>
+<option value="bookTitle">Sort by Title</option>
+<option value="pages">Sort by Pages</option>
+</select>
+
+<button onclick="clearAll()" class="danger">Delete All</button>
+
+</div>
+
+<!-- List -->
+<h2>📖 Books</h2>
+<ul id="list"></ul>
+
+<!-- Statistics -->
+<h2>📊 Statistics</h2>
+<div class="card" id="stats"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

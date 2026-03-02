@@ -1,0 +1,99 @@
+/* Apply box-sizing to everything */
+*{
+box-sizing: border-box;
+}
+
+/* ===== General ===== */
+
+body{
+font-family: Arial, sans-serif;
+background:#d4f1f4; /* Light turquoise background */
+margin:0;
+color:#333;
+}
+
+/* Center container */
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+/* Cards */
+.card{
+background:white;
+padding:20px;
+border-radius:16px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+/* Inputs */
+input, select{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+/* Buttons */
+button{
+padding:12px 18px;
+border:none;
+border-radius:10px;
+background:#008c9e;
+color:white;
+cursor:pointer;
+transition:0.3s;
+font-size:15px;
+}
+
+button:hover{
+background:#006f7a;
+}
+
+/* Danger button */
+.danger{
+background:#e74c3c;
+}
+
+/* Book list */
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:white;
+padding:18px;
+margin:10px 0;
+border-radius:14px;
+box-shadow:0 3px 12px rgba(0,0,0,0.08);
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+flex-wrap:wrap;
+gap:10px;
+}
+
+/* Mobile responsiveness */
+@media(max-width:600px){
+
+.container{
+padding:12px;
+}
+
+li{
+flex-direction:column;
+align-items:flex-start;
+}
+
+button{
+width:100%;
+}
+
+}
